@@ -1,0 +1,7 @@
+# compiled binary
+jlp
+
+# Log files for testing
+*.log
+
+
